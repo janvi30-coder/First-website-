@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Core Pages -->
+  <url><loc>https://www.usbgcomposite.com/</loc><priority>1.0</priority></url>
+  <url><loc>https://www.usbgcomposite.com/about/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.usbgcomposite.com/services/</loc><priority>0.9</priority></url>
+  <url><loc>https://www.usbgcomposite.com/industries/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.usbgcomposite.com/projects/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.usbgcomposite.com/quality-safety/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.usbgcomposite.com/certifications/</loc><priority>0.6</priority></url>
+  <url><loc>https://www.usbgcomposite.com/locations/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.usbgcomposite.com/resources/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.usbgcomposite.com/contact/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.usbgcomposite.com/request-quote/</loc><priority>0.9</priority></url>
+  <url><loc>https://www.usbgcomposite.com/privacy-policy/</loc><priority>0.3</priority></url>
+  <url><loc>https://www.usbgcomposite.com/terms/</loc><priority>0.3</priority></url>
+
+  <!-- A. Composite Piping -->
+  <url><loc>https://www.usbgcomposite.com/services/frp-grp-pipeline-installation/</loc><priority>0.9</priority></url>
+  <url><loc>https://www.usbgcomposite.com/services/hdpe-pipeline-butt-fusion-jointing/</loc><priority>0.9</priority></url>
+  <url><loc>https://www.usbgcomposite.com/services/pph-pipeline-jointing-installation/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.usbgcomposite.com/services/pvc-cpvc-upvc-pipeline-jointing/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.usbgcomposite.com/services/industrial-piping-fabrication-erection/</loc><priority>0.8</priority></url>
+
+  <!-- B. Corrosion Protection -->
+  <url><loc>https://www.usbgcomposite.com/services/frp-lining-application/</loc><priority>0.9</priority></url>
+  <url><loc>https://www.usbgcomposite.com/services/hdpe-membrane-sheet-application/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.usbgcomposite.com/services/pvc-lining/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.usbgcomposite.com/services/ar-brick-lining/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.usbgcomposite.com/services/rubber-lining/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.usbgcomposite.com/services/mastic-lining/</loc><priority>0.6</priority></url>
+  <url><loc>https://www.usbgcomposite.com/services/frp-lamination/</loc><priority>0.6</priority></url>
+  <url><loc>https://www.usbgcomposite.com/services/chemical-resistant-coating-systems/</loc><priority>0.6</priority></url>
+
+  <!-- C. Industrial Maintenance -->
+  <url><loc>https://www.usbgcomposite.com/services/frp-tank-manufacturing-installation/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.usbgcomposite.com/services/frp-tank-repair-rehabilitation/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.usbgcomposite.com/services/composite-equipment-repair/</loc><priority>0.6</priority></url>
+  <url><loc>https://www.usbgcomposite.com/services/plant-shutdown-maintenance/</loc><priority>0.6</priority></url>
+  <url><loc>https://www.usbgcomposite.com/services/mechanical-maintenance-support/</loc><priority>0.6</priority></url>
+  <url><loc>https://www.usbgcomposite.com/services/industrial-equipment-installation/</loc><priority>0.6</priority></url>
+
+  <!-- D. FRP Structural Products -->
+  <url><loc>https://www.usbgcomposite.com/services/frp-grating-installation/</loc><priority>0.9</priority></url>
+  <url><loc>https://www.usbgcomposite.com/services/frp-handrail-walkway-installation/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.usbgcomposite.com/services/frp-fencing-road-divider-installation/</loc><priority>0.8</priority></url>
+
+  <!-- Industries (16) -->
+  <url><loc>https://www.usbgcomposite.com/industries/chemical-plants/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.usbgcomposite.com/industries/fertilizer-industries/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.usbgcomposite.com/industries/oil-and-gas/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.usbgcomposite.com/industries/power-plants/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.usbgcomposite.com/industries/water-wastewater-etp-stp/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.usbgcomposite.com/industries/cement-plants/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.usbgcomposite.com/industries/steel-plants/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.usbgcomposite.com/industries/zinc-copper-smelters/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.usbgcomposite.com/industries/mining-mineral-processing/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.usbgcomposite.com/industries/pharmaceutical-industries/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.usbgcomposite.com/industries/pulp-and-paper/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.usbgcomposite.com/industries/desalination/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.usbgcomposite.com/industries/marine-and-offshore/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.usbgcomposite.com/industries/electroplating/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.usbgcomposite.com/industries/textile/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.usbgcomposite.com/industries/food-and-beverage/</loc><priority>0.7</priority></url>
+
+  <!-- Corporate Offices (14) -->
+  <url><loc>https://www.usbgcomposite.com/locations/mumbai/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.usbgcomposite.com/locations/pune/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.usbgcomposite.com/locations/surat/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.usbgcomposite.com/locations/vadodara/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.usbgcomposite.com/locations/bharuch/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.usbgcomposite.com/locations/jamnagar/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.usbgcomposite.com/locations/jaipur/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.usbgcomposite.com/locations/udaipur/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.usbgcomposite.com/locations/chittorgarh/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.usbgcomposite.com/locations/indore/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.usbgcomposite.com/locations/bhopal/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.usbgcomposite.com/locations/angul/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.usbgcomposite.com/locations/visakhapatnam/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.usbgcomposite.com/locations/chennai/</loc><priority>0.7</priority></url>
+
+  <!-- Resources / Blog (6) -->
+  <url><loc>https://www.usbgcomposite.com/resources/frp-vs-steel-for-chemical-piping/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.usbgcomposite.com/resources/how-hdpe-butt-fusion-jointing-works/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.usbgcomposite.com/resources/choosing-the-right-lining-for-acid-storage-tanks/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.usbgcomposite.com/resources/what-to-plan-before-a-plant-shutdown/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.usbgcomposite.com/resources/frp-grating-vs-galvanized-steel-grating/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.usbgcomposite.com/resources/pph-vs-pvc-cpvc-industrial-piping-guide/</loc><priority>0.7</priority></url>
+</urlset>

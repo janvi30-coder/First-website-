@@ -1,0 +1,18 @@
+{
+  "name": "USBG Composite Solutions",
+  "short_name": "USBG",
+  "description": "Industrial composite engineering, FRP/GRP piping, HDPE butt fusion, and corrosion protection services across India.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#0B2545",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
